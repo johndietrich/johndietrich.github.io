@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blotch Calendar</title>
+  <meta name="description" content="Blotch Calendar shows your upcoming Google Calendar meetings on a Blotch e-ink smart frame.">
+  <style>
+    :root { color-scheme: light; --ink: #1a1a1a; --muted: #5c5c5c; --rule: #e2e2e2; --accent: #1a1a1a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #fff; }
+    main { max-width: 680px; margin: 0 auto; padding: 56px 24px 40px; }
+    h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .tagline { color: var(--muted); font-size: 1.15rem; margin: 0 0 36px; }
+    h2 { font-size: 1.15rem; margin: 36px 0 8px; }
+    ul { padding-left: 1.2em; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); }
+    footer { max-width: 680px; margin: 0 auto; padding: 20px 24px 48px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Blotch Calendar</h1>
+    <p class="tagline">Your upcoming Google Calendar meetings on a Blotch e-ink smart frame.</p>
+
+    <p>Blotch Calendar is a widget for the <a href="https://blotch.app">Blotch</a> smart frame. Once you connect your Google account, it reads one calendar you choose and shows what's coming up, so you can see your day at a glance without picking up your phone.</p>
+
+    <h2>What it shows</h2>
+    <ul>
+      <li>The current time, and the meeting you're in right now, or how long you're free until the next one.</li>
+      <li>An <strong>Agenda</strong> view that lists upcoming meetings by day, or a <strong>Timeline</strong> view that shows the next few hours, hour by hour.</li>
+      <li>Only meetings that haven't ended yet. Finished meetings drop off at each refresh.</li>
+      <li>Options to show or hide all-day events, meetings you've declined, and meeting locations.</li>
+    </ul>
+
+    <h2>How it uses your Google account</h2>
+    <p>The widget asks Google for <strong>read-only</strong> access to your calendars, which it uses only to draw the widget on your own frame. It can't create, change or delete anything in your calendar, and it doesn't store, share or sell your calendar data. The <a href="privacy.html">privacy policy</a> has the details.</p>
+
+    <h2>Getting started</h2>
+    <p>Add <em>Blotch Calendar</em> to a Page in the Blotch Console, choose <strong>Connect</strong> to sign in with Google, and pick your calendar and display options. You can disconnect at any time.</p>
+  </main>
+  <footer>
+    <a href="privacy.html">Privacy policy</a> ·
+    <a href="https://github.com/johndietrich/blotchcalendar/issues">Contact</a> ·
+    An independent project, not affiliated with Google or Blotch.
+  </footer>
+</body>
+</html>
